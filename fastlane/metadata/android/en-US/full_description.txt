@@ -1,0 +1,16 @@
+Shiyin is a native Android app with a Simplified Chinese interface. It runs on Android 8.0 and later.
+
+Did you promise to plant a tree this spring or every spring? Save the words you signed so you can check them later.
+
+Write your promise
+Choose a title, enter the text and add your name. Review everything before signing. The signed record keeps the title, text, name and original signature together.
+
+Find and check a record
+Search your local collection or import an existing file. A recipient can verify a completed HTML certificate offline in a browser. Optional online checks query public block records.
+
+Keep your key on the original device
+Your first signature creates a local key. Use it to demonstrate that you still hold the original key or to answer a one-time challenge. Keep your original installation. Importing a document cannot restore the private key after you uninstall the app, erase its data or change phones.
+
+Signing happens locally. The timestamp service receives a digital fingerprint. A receipt is followed by a complete proof and six block confirmations. Once those checks pass, you can save an HTML certificate on the signing device. Creating a progress link or QR code sends signed content and proof data to a sharing service. Anyone with the link can read the promise and forward it.
+
+A signature binds the text to a key. The name is self-reported. You still need to confirm who signed and whether they kept the promise.

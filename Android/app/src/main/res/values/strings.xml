@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">誓言印章</string>
+    <color name="paper">#FFFCF7</color>
+    <style name="ShiyinTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:colorAccent">#982018</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

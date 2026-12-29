@@ -1,0 +1,1 @@
+The writing area now adapts to screen height. Finishing a name on Android 8 no longer selects the title. HTML imports open in the reader, while JSON backups show the signed record first. The proof view keeps its place when you return from details. Check the app version in Settings and review the signing prompt before answering a challenge.

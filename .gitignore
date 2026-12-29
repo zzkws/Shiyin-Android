@@ -1,0 +1,15 @@
+.DS_Store
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.keystore
+*.jks
+*.p12
+*.apk
+*.aab
+*.log
+.env*
+node_modules/
+Web/kit/*-kit.txt

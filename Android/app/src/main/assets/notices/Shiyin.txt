@@ -1,0 +1,15 @@
+誓言印章 · Shiyin for Android
+Copyright © 2026 静水载舟 Quiet Engine
+
+你可以在 GNU 通用公共许可证第 2 版或自行选择的后续版本（GPL-2.0-or-later）下使用、研究、修改和再分发本项目的 Android 自有代码和共用凭证阅读器。随应用提供的自有图标、纸面与火漆印在有权授权的范围内随项目分发。用户自己的誓言、密钥及个人资料不属于本授权。
+
+应用包含 Apache-2.0、MIT 和 Bouncy Castle 许可的第三方代码，分别保留原条款。含 Apache-2.0 组件的组合程序使用上述“或后续版本”选项，依照 GPL 第 3 版分发。返回上级列表可查看两个版本的 GPL 全文和各组件许可。
+
+源代码与使用支持  hello@quietengine.site
+来信请写明「誓言印章 Android」、版本号和构建号。请勿发送真实誓言、私钥或签名资料。
+
+This program is free software. You can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY, without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+The app's own Android and shared reader sources are GPL-2.0-or-later. The combined application with Apache-2.0 dependencies is distributed under GPL version 3. The license texts are available in the parent list. The original terms of the third-party components remain in effect.

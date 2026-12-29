@@ -1,0 +1,7 @@
+<resources>
+    <style name="ShiyinTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#171513</item>
+        <item name="android:colorAccent">#FFA595</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
