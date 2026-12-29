@@ -1,1 +1,1 @@
-First public Android build from Quiet Engine. Install the signed APK from our site or GitHub, or add the Quiet Engine repository to F-Droid. Keep any earlier test installation. Its signing certificate is different.
+First public Android build from Quiet Engine. Download the signed APK from our website or GitHub. Keep any earlier test installation. Its signing certificate is different.

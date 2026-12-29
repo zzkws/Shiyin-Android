@@ -6,9 +6,7 @@
 
 **Android 2.2（5）**　Android 8.0 起　·　Kotlin　·　Jetpack Compose　·　[使用与构建](Android/README.md)
 
-[官网直接下载 APK](https://quietengine.site/shiyin/Shiyin-2.2-5-release.apk)　·　[GitHub Releases](https://github.com/zzkws/Shiyin-Android/releases)　·　[添加静水载舟 F-Droid 独立源](https://quietengine.site/fdroid/repo?fingerprint=D0AD5543854878E8C5FAC7EEDEF58ED1AC863C760B7C64157F4EF223BFCEC1B4)
-
-如需用 F-Droid 安装，请将上方软件源链接复制到 F-Droid 的「设置 → 软件源」中添加，刷新后搜索「誓言印章」。本源由静水载舟签署和维护，当前未收录到 F-Droid 主仓库。
+[官网直接下载 APK](https://quietengine.site/shiyin/Shiyin-2.2-5-release.apk)　·　[GitHub Releases](https://github.com/zzkws/Shiyin-Android/releases)　·　[官网在线使用与下载](https://quietengine.site/shiyin#download)
 
 > 自有代码和阅读器以 [GPL-2.0-or-later](Android/COPYING.md) 开源。如已安装开发证书签名的试用版，请保留原安装和设备。文件只能恢复原件，不能恢复签署用的私钥。
 
